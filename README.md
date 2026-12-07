@@ -13,7 +13,7 @@ The PyTorch CNN sees a centered 28×28 image. Two convolution layers learn to di
 
 Run `python model.py` to retrain the included weights.
 
-
+[Screenshot studio](https://glint.konhito.dev)
 
 
 
