@@ -13,4 +13,6 @@ Run `python model.py` to retrain the included weights.
 
 ## Screenshot
 
+![The app predicting X from a hand-drawn mark](handwritten-x.png)
+
 ![Windows app predicting O from a mouse drawing](screenshot.png)
