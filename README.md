@@ -1,5 +1,7 @@
 # Draw-to-Play CNN Tic-Tac-Toe
 
+![The app predicting X from a hand-drawn mark](handwritten-x.png)
+
 A local two-player game. Select an empty square, draw an X or O in the pad, and click **Predict**. Choose the correct mark to confirm the move. The board changes only after confirmation, and each turn accepts its assigned mark.
 
 ```powershell
@@ -11,8 +13,8 @@ The PyTorch CNN sees a centered 28×28 image. Two convolution layers learn to di
 
 Run `python model.py` to retrain the included weights.
 
-## Screenshot
 
-![The app predicting X from a hand-drawn mark](handwritten-x.png)
 
-![Windows app predicting O from a mouse drawing](screenshot.png)
+
+
+
